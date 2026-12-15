@@ -49,6 +49,7 @@ A public log of every contribution lives at **[faizzyhon/open-source-journey](ht
  
 - **[Gale](https://github.com/faizzyhon/Gale)**: an open-source Windows download manager
 - **[Cyberburg](https://github.com/faizzyhon/Cyberburg)**: a Python/Flask web security assessment framework (recon, scanning, reporting) for education and authorized testing only
+- **Android apps** (Java/Kotlin, published on APKPure): VPNShare Pro (VPN hotspot sharing), Keep Cipher Notes (AES-encrypted notes) and a GPS mocking emulator
 - **[faizzyhon.com](https://faizzyhon.com)**: developer tools and a blog
 - Production web software for hotels and clinics in Saudi Arabia: a hotel finance system, a billing and booking platform, and a bilingual Arabic/English clinic site
 ---
