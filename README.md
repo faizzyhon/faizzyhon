@@ -24,6 +24,7 @@ I build language-model systems that actually run: small models fine-tuned, compr
 - Building **[rihla-llm](https://github.com/faizzyhon/rihla-llm)**: a multilingual (Arabic / English / Urdu) LLM pipeline from data cleaning to serving
 - Building **[KORA](https://github.com/faizzyhon/kora)**: an open-source execution-control layer for AI workloads (task graphs, deterministic-first execution, validation, model escalation only when needed); currently alpha
 - Recently landed **2 merged bug fixes** in **[keon/algorithms](https://github.com/keon/algorithms)** (25.4k★), Python corrections to `roman_to_int` and `_remove_punctuation` ([commits](https://github.com/keon/algorithms/commits?author=faizzyhon))
+
 ---
  
 ## Selected work
@@ -54,6 +55,7 @@ A public log of every contribution lives at **[faizzyhon/open-source-journey](ht
 - **Android apps** (Java/Kotlin, published on APKPure): VPNShare Pro (VPN hotspot sharing), Keep Cipher Notes (AES-encrypted notes) and a GPS mocking emulator
 - **[faizzyhon.com](https://faizzyhon.com)**: developer tools and a blog
 - Production web software for hotels and clinics in Saudi Arabia: a hotel finance system, a billing and booking platform, and a bilingual Arabic/English clinic site
+
 ---
  
 ## Stack
@@ -74,6 +76,7 @@ A public log of every contribution lives at **[faizzyhon/open-source-journey](ht
 <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
 <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" />
 </p>
+
 ---
  
 ## Credentials
@@ -83,6 +86,7 @@ A public log of every contribution lives at **[faizzyhon/open-source-journey](ht
 - **ML Engineer**, Systems Limited (remote, 2023–2024): text-classification and NLP pipelines served via FastAPI and Flask
 - **Full Stack Developer**, freelance (2022–present): web software for clients in Saudi Arabia, including a hotel finance system and a bilingual clinic site
 - **Certified Ethical Hacker (CEH)**, EC-Council (2024)
+
 ---
  
 ## GitHub
@@ -93,6 +97,7 @@ A public log of every contribution lives at **[faizzyhon/open-source-journey](ht
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=faizzyhon&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="160" />
 </a>
 </div>
+
 ---
  
 ## Reach me
