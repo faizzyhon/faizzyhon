@@ -60,10 +60,10 @@ A public log of every contribution lives at **[faizzyhon/open-source-journey](ht
  
 ## Stack
  
-**Languages**  &nbsp; Python · TypeScript · JavaScript · PHP · SQL · C++ · Shell
-**AI / ML**  &nbsp; PyTorch · TensorFlow · scikit-learn · Hugging Face Transformers · LangChain · ONNX Runtime · Ollama · OpenAI and Anthropic APIs
-**Model serving**  &nbsp; FastAPI · Flask · Docker · PostgreSQL
-**Web**  &nbsp; Next.js · React · Tailwind
+**Languages**  &nbsp; Python · TypeScript · JavaScript · PHP · SQL · C++ · Shell  
+**AI / ML**  &nbsp; PyTorch · TensorFlow · scikit-learn · Hugging Face Transformers · LangChain · ONNX Runtime · Ollama · OpenAI and Anthropic APIs  
+**Model serving**  &nbsp; FastAPI · Flask · Docker · PostgreSQL  
+**Web**  &nbsp; Next.js · React · Tailwind  
 **Infra**  &nbsp; Vercel · Supabase · GitHub Actions
  
 <p>
